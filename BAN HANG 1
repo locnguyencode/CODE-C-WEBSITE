@@ -1,0 +1,30 @@
+#include<stdio.h>
+#include<math.h>
+#include<stdlib.h>
+int main(){
+char ma;//nhay don
+printf("NHAP MA:");
+scanf("%c",&ma);
+int n;//so luong
+printf("nhap so luong:",1);
+scanf("%d",&n);
+double thanhtien,gia;
+printf("nhap gia:");
+scanf("%lf",&gia);
+if(n<10){
+thanhtien=gia*n;
+}
+else if(n>=10&&n<=20){
+thanhtien=10*gia*n+(n-10)*gia*0.9;//giam 10%
+}
+else {
+thanhtien=10*gia*n+(n-20)*gia*0.85;//giam 15%
+}
+printf("\n=============================================MENU===============================\n");
+printf("in ra ma[<-------------------------->]:%c\n",ma);
+printf("in ra so luong ^_^ ^_^: %d\n",n);
+printf("in ra gia ^--^:%.0lf\n",gia);
+printf("in ra tong tien{<>}:%.0lf\n",thanhtien);
+return 0;
+
+}
